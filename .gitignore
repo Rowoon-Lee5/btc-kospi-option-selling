@@ -1,0 +1,18 @@
+# 허용한 것만 올린다. 거래소 원자료와 거기서 나온 가격이 든 파일은 공개하지 않는다.
+/*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/scripts/
+!/docs/
+!/results/
+!/review/
+/docs/research/
+/review/**/*.pkl
+/review/**/*.csv
+/review/**/*.log
+/review/**/*.err
+__pycache__/
+*.pyc
+*.parquet
+*.pkl
