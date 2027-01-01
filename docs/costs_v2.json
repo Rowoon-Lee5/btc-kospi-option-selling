@@ -1,0 +1,22 @@
+{
+ "eth_fri": {
+  "measured_pct": 1.0606,
+  "trades": 3729,
+  "slip": 0.015
+ },
+ "eth_sat": {
+  "measured_pct": 0.492,
+  "trades": 1401,
+  "slip": 0.015
+ },
+ "btc_fri": {
+  "slip": 0.015
+ },
+ "fees": {
+  "opt": 0.0003,
+  "cap": 0.125,
+  "sett": 0.00015,
+  "perp": 0.0005
+ },
+ "band": 0.1
+}
